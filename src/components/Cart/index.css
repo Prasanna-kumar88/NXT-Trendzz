@@ -1,0 +1,48 @@
+
+.cart-container {
+  display: flex;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 32px 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.cart-content-container {
+  width: 100%;
+  max-width: 1110px;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.cart-heading {
+  color: #3e4c59;
+  font-size: 32px;
+  margin: 0;
+}
+
+.remove-all-button {
+  background-color: transparent;
+  border: none;
+  color: #0b69ff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 576px) {
+  .cart-container {
+    padding: 20px 12px;
+  }
+
+  .cart-heading {
+    font-size: 24px;
+  }
+
+  .remove-all-button {
+    font-size: 14px;
+  }
+}
